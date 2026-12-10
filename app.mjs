@@ -10,6 +10,22 @@ const label=s=>`${fmt(s)}（${wd(s)}）`,full=s=>`${s.slice(0,4)}年${label(s)}`
 let sharing=null,localBackup=null,leadDraftRevision=0;
 const NOTES_STORAGE='shipping-guide-publisher-notes-v1';let publisherNotes={};
 try{const saved=JSON.parse(localStorage.getItem(NOTES_STORAGE)||'{}');if(saved&&typeof saved==='object'&&!Array.isArray(saved))for(const [id,value] of Object.entries(saved))if(value&&typeof value.text==='string'&&value.text.length<=10000&&Number.isInteger(value.revision))publisherNotes[id]=value}catch{}
+function renderQuickCalendars(){
+ const host=$('#quickCalendars');if(!host)return;
+ const base=date(today());base.setUTCDate(1);
+ host.innerHTML=Array.from({length:3},(_,index)=>{
+  const monthDate=new Date(Date.UTC(base.getUTCFullYear(),base.getUTCMonth()+index-1,1));
+  const start=key(monthDate),year=monthDate.getUTCFullYear(),mo=monthDate.getUTCMonth()+1;
+  const daysInMonth=new Date(Date.UTC(year,mo,0)).getUTCDate(),offset=(monthDate.getUTCDay()+6)%7;
+  const heading=index===0?'前月':index===1?'当月':'翌月';
+  const cells=Array.from({length:offset},()=>'<span class=\"quick-cal-empty\"></span>');
+  for(let day=1;day<=daysInMonth;day++){
+   const value=plus(start,day-1),dow=date(value).getUTCDay(),holiday=holidays(year).has(value);
+   cells.push(`<button type=\"button\" class=\"quick-cal-day ${dow===0||dow===6?'weekend':''} ${dow===0?'sunday':''} ${dow===6?'saturday':''} ${holiday?'holiday':''} ${value===today()?'today':''} ${value===order()?'selected':''}\" data-quick-date=\"${value}\" aria-label=\"${esc(label(value)+(holiday?' '+holidays(year).get(value):''))}\" aria-pressed=\"${value===order()}\">${day}</button>`);
+  }
+  return `<section class=\"quick-calendar\" aria-label=\"${year}年${mo}月（${heading}）\"><div class=\"quick-calendar-heading\"><span>${heading}</span><strong>${year}年 ${mo}月</strong></div><div class=\"quick-calendar-grid\"><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span><span>日</span>${cells.join('')}</div></section>`;
+ }).join('');
+}
 const notesUi=initializePublisherNotes({getPublisher:id=>publishers.find(p=>p.id===id),getNote:id=>publisherNotes[id]?.text||'',getRevision:id=>sharing?.configured?sharing.revision('publisherNotes/'+id):(publisherNotes[id]?.revision||0),canEdit:()=>!sharedConfig||sharing?.canEdit()===true,toast,saveNote:async(id,text,revision)=>{const p=publishers.find(p=>p.id===id);if(!p)return false;if(sharing?.configured)return sharing.perform('setNote',id,p.name,text,revision);const previous=publisherNotes[id];if((previous?.revision||0)!==revision){toast('最新の注意事項を確認してから保存してください。');return false}const next={...publisherNotes,[id]:{text,revision:revision+1}};try{localStorage.setItem(NOTES_STORAGE,JSON.stringify(next));publisherNotes=next;notesUi.refresh();return true}catch{toast('保存できませんでした。');return false}}});
 let clock=japanNow(),followToday=true,ready=false,calculationKey='';
 const today=()=>clock.date;
@@ -84,3 +100,9 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncClock(
 window.addEventListener('focus',()=>syncClock(true));
 window.addEventListener('pageshow',()=>syncClock(true));
 init().catch(e=>{$('#tableRegion').innerHTML=`<div class="empty-results">${esc(e.message)}<br>ページを再読み込みしてください。</div>`});
+
+
+const renderWithoutQuickCalendars=render;
+render=function(){renderQuickCalendars();return renderWithoutQuickCalendars()};
+$('#quickCalendars').addEventListener('click',event=>{const button=event.target.closest('[data-quick-date]');if(!button)return;$('#orderDate').value=button.dataset.quickDate;followToday=$('#orderDate').value===today();render()});
+renderQuickCalendars();
