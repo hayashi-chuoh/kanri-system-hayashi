@@ -5,6 +5,7 @@ export function initializeSharing(config,{onData,onState,toast,localData}){
   const canEdit=()=>state.state==='connected'&&!pending;
   function refresh(){
     $('#sharingBar').hidden=false;
+    $('#openSettings').hidden=!canEdit();
     const labels={'connecting':'共有に接続中…','signed-out':'閲覧中','pending':'閲覧中','unverified':'閲覧中','connected':'編集モード・変更は共有保存されます','error':'共有に接続できません'};
     $('#sharingStatus').textContent=labels[state.state]||'共有を準備中';
     $('#sharingLogin').hidden=state.state==='connected';$('#sharingLogin').disabled=!store;
