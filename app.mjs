@@ -4,6 +4,7 @@ import {initializeSharing} from './sharing-ui.mjs?v=editor-2';
 import {key,date,plus,diff,holidays,closedReason,schedule,monday,afterCutoff} from './engine.mjs?v=mobile-20261111';
 import {japanNow} from './clock.mjs';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$('.board-toolbar').insertBefore($('.controls'),$('.toolbar-actions'));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=s=>s?`${Number(s.slice(5,7))}/${Number(s.slice(8,10))}`:'–',wd=s=>'日月火水木金土'[date(s).getUTCDay()];
 const label=s=>`${fmt(s)}（${wd(s)}）`,full=s=>`${s.slice(0,4)}年${label(s)}`;
