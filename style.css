@@ -174,3 +174,9 @@ tbody td{background:#fff}td:first-child{background:#fff}tbody tr:hover td{backgr
 
 /* Show the app title at the top of the orange calendar sidebar. */
 @media(min-width:901px){.sidebar::before{content:"宅直納期早見表";display:block;flex:0 0 auto;margin:0 0 12px;color:#fff8f1;font-size:24px;line-height:1.45;letter-spacing:.3px;font-weight:700}.top-dashboard-left .page-title-heading h1{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
+
+
+/* Keep the order date in the title and place a prominent live clock beside it. */
+@media(min-width:1101px){.board-toolbar{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto}.board-title{grid-column:1;grid-row:1}.board-toolbar>.controls{grid-column:1;grid-row:2}.board-toolbar>.toolbar-actions{grid-column:1;grid-row:3}}
+.board-title{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:10px 22px;min-width:0}.board-title #boardTitle{font-size:22px;letter-spacing:.3px;white-space:nowrap}.board-title .title-live-clock{gap:14px}.board-title .title-live-clock #liveClockDate{font-size:18px;color:#675d55}.board-title .title-live-clock .clock-line strong{font-size:30px;letter-spacing:.5px;color:#4f4741}.board-title .title-live-clock .clock-line small{font-size:12px}
+@media(max-width:700px){.board-toolbar .board-title{align-items:flex-start;flex-direction:column;gap:8px}.board-title #boardTitle{font-size:17px;white-space:normal}.board-title .title-live-clock{gap:8px}.board-title .title-live-clock #liveClockDate{font-size:13px}.board-title .title-live-clock .clock-line strong{font-size:22px}}
