@@ -100,3 +100,6 @@ body{background:#fbf7f2;color:#3d312a}
 .controls{background:#fffdfb}.quick-calendar{background:#fffdfa}
 .cutoff-notice{background:#fff2df;border-color:#e9bf83;border-left-color:#d8793d;color:#80502b}
 .handoff-control,.busy-toggle,.busy-header{display:none!important}
+
+/* Funnel-shaped publisher filter icon. */
+.publisher-search-trigger>.filter-icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 19px;width:19px;height:19px;color:#a7b19b}.publisher-search-trigger>.filter-icon svg{display:block;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
