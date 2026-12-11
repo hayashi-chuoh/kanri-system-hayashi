@@ -113,3 +113,10 @@ renderQuickCalendars();
 const publisherSearchButton=$('#openPublisherSearch'),publisherSearchForm=$('#publisherSearchForm');
 const submitPublisherSearch=publisherSearchForm.onsubmit;publisherSearchForm.onsubmit=e=>{submitPublisherSearch(e);if(selectedPublisherIds.length)$('#publisherSearchLabel').textContent='選択解除'};
 publisherSearchButton.onclick=()=>{if(selectedPublisherIds.length){selectedPublisherIds=[];document.querySelectorAll('[data-publisher-select]').forEach(input=>input.checked=false);$('#publisherSearchLabel').textContent='出版社を選択';render();return}document.querySelectorAll('[data-publisher-select]').forEach(input=>input.checked=false);publisherSearchDialog.showModal()};
+
+
+// Keep sidebar reference and editor status at the bottom on phones.
+const mobileSidebarQuery=matchMedia('(max-width:900px)'),mobileSidebar=document.querySelector('.sidebar'),mobilePrototypeNote=document.querySelector('.top-dashboard-right>.prototype-note'),mobileSharingBar=document.querySelector('#sharingBar'),mobileSidebarFoot=document.querySelector('.sidebar-foot');
+const prototypeNoteAnchor=document.createComment('prototype note position'),sharingBarAnchor=document.createComment('sharing bar position');mobilePrototypeNote.before(prototypeNoteAnchor);mobileSharingBar.before(sharingBarAnchor);
+function placeMobileSidebarContent(){if(mobileSidebarQuery.matches){mobileSidebar.insertBefore(mobilePrototypeNote,mobileSidebarFoot);mobileSidebar.append(mobileSharingBar)}else{prototypeNoteAnchor.after(mobilePrototypeNote);sharingBarAnchor.after(mobileSharingBar)}}
+mobileSidebarQuery.addEventListener('change',placeMobileSidebarContent);placeMobileSidebarContent();
