@@ -103,3 +103,26 @@ body{background:#fbf7f2;color:#3d312a}
 
 /* Funnel-shaped publisher filter icon. */
 .publisher-search-trigger>.filter-icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 19px;width:19px;height:19px;color:#a7b19b}.publisher-search-trigger>.filter-icon svg{display:block;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* Orange accents with white and gray surfaces throughout the interface. */
+:root{--ink:#3f3b38;--muted:#85817d;--line:#dedbd8;--teal:#d66a2c;--green:#e17a3e;--amber:#c77936;--bg:#f2f2f1;--blue:#71859d}
+body{background:#f1f1f0;color:#3f3b38}
+header,.controls,.summary,.board,.event-preview,.method,.quick-calendar,dialog.drawer,.publisher-search-option{background:#fff}
+.sidebar{background:#bd5726;color:#fff0e7}.brand,.workspace,.sidebar-foot{color:#fff7f1}.brand-mark{border-color:#f1b28c;color:#fff0e7}
+.brand small,.workspace small,.nav-caption,.small-label,.sidebar-foot small{color:#f1c4a5}.workspace{border-color:#d77c4e}.workspace>span{background:#d47a4d;color:#fff}
+.nav{color:#ffe0cb}.nav.active{background:#a9471d;color:#fff}.nav i{color:#ffd0ad}.sidebar-guide{border-color:#da8658}.mini-route b{color:#fff0e4}.mini-route em{color:#f1c4a5}
+.saved-dot,.clock-dot{background:#e57a3b}button:focus-visible,a:focus-visible{outline-color:#e78348}input:focus,select:focus{outline-color:#e78348}
+.primary,.btn.primary,#openSettings{background:#d66a2c;border-color:#d66a2c;color:#fff}.text-btn,.date-nav button,.field-label,.eyebrow,h3{color:#b95b2b}
+.prototype-note,.prototype-note>span:first-child{color:#827d77}.prototype-note>span:first-child{border-color:#d9d6d2}.view-switch{background:#e8e7e5}.view-switch .selected{color:#bd5d2c}
+.quick-cal-day.selected{background:#d66a2c;color:#fff}.quick-cal-day.today{box-shadow:inset 0 0 0 1px #e1834d}.quick-cal-day.selected.today{box-shadow:inset 0 0 0 1px #a74b20}
+.quick-calendar,.controls,.summary,.board,.event-preview,.method{border-color:#dedbd8}.stat-symbol.green-bg{background:#fbe8dc;color:#cc642d}.stat-symbol.amber-bg{background:#f2efec;color:#bd6e32}.summary-item strong{color:#55443a}.summary-item>.text-btn{color:#bd642f}
+.publisher-name,.board-title h2,h1,h2{color:#403a36}.ship-date{color:#c4612d}.cutoff{color:#8a5e43}.publisher-search-trigger{background:#fff;color:#554941;border-color:#dedbd8}.publisher-search-trigger>.filter-icon{color:#c4622d}
+.publisher-search-option{color:#49433e;border-color:#dedbd8}.publisher-search-option input{accent-color:#d66a2c}.publisher-search-option:hover{background:#f6f5f4}.search,.chip{background:#fff;border-color:#dedbd8}.chip{color:#a85b30}.chip.selected{color:#ae541e;border-color:#dca175;background:#fff2e9}
+th{background:#e9e8e6;color:#625d58;border-color:#d8d6d3}td{color:#625d58;border-color:#e4e2df}td:first-child{background:#fff;box-shadow:1px 0 #e4e2df}tbody tr:hover td{background:#f5f4f3}tr.changed td{background:#fff8f3}tr.changed:hover td{background:#ffefe5}tr.changed td:first-child{box-shadow:inset 3px 0 #d66a2c,1px 0 #e4e2df}
+.table-wrap,.mobile-card-list{background:#f1f1f0}.mobile-card-list{border-color:#dedbd8}.publisher-card{background:#fff;border-color:#dedbd8}.card-heading strong{color:#443d38}.card-conditions{background:#f2f1ef}.card-conditions .condition-main{color:#67564a}.card-footer{border-color:#e1dfdc;color:#756e68}
+.mobile-week-head{background:#e9e8e6;color:#625d58}.week-day-line{background:#fff;border-color:#e5e2df}.week-day-line.day-selected{background:#fff0e6}.mobile-direct{color:#b95b2b}.sharing-bar{border-color:#e5d4c8;background:#f6f4f2;color:#73503d}
+.target-info,.lead-formula,.order-summary{background:#f1f0ee;color:#655b53}.lead-formula span{color:#71859d}.notice,.holiday-banner,.cutoff-notice{background:#f3f1ef;border-color:#d8d3ce;border-left-color:#d66a2c;color:#6d5545}
+.label,.drawer-intro,.drawer-tabs button,.drawer-tabs .selected,.close,.condition-main{color:#6b5445}.label input,.label select,.time-control input{background:#fff;border-color:#d9d6d2;color:#49433e}.drawer-tabs .selected{border-bottom-color:#d66a2c}
+.cal-day{background:#f1f0ee;color:#60564e}.cal-day.weekend{background:#e9e7e4;color:#827d77}.cal-day.range{background:#ffede2;border-color:#e5ad8b;color:#a84e20}.cal-day.closure{background:#f1efed;border-color:#d8d2cc;color:#786555}
+.journey-step:before{background:#d66a2c;box-shadow:0 0 0 1px #e5ad8b}.journey-step h3,.journey-step strong,.order-summary b{color:#ba5c2c}.journey-step.blue:before{background:#71859d;box-shadow:0 0 0 1px #b5c0cc}
+.publisher-notes-dialog textarea{border-color:#d9d6d2;color:#403a36}.publisher-notes-dialog textarea:focus{outline-color:#e78348}#toast{background:#9e481e;color:#fff}
