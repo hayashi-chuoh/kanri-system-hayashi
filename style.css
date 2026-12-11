@@ -192,3 +192,6 @@ table:not(.week-table) .publisher-name+.publisher-sub{display:none!important}
 
 /* Reserve the mobile page bottom for sidebar content. */
 @media(max-width:900px){body{display:flex;flex-direction:column}.shell{order:1;margin:0}.sidebar{display:flex;order:2;position:static;inset:auto;width:auto;min-height:0;margin:16px 12px;padding:14px 12px 12px;gap:8px;border-radius:10px}.sidebar-calendars{display:grid!important;grid-template-columns:minmax(0,1fr);gap:8px;width:100%;margin:0}.top-dashboard-left .quick-calendars{display:none!important}.sidebar>.prototype-note{display:block!important;margin:2px 0;padding:8px;border:1px solid #da8658;border-radius:6px;color:#fff4ec;font-size:10px;line-height:1.7}.sidebar>.prototype-note .prototype-copy{display:inline}.sidebar>.prototype-note .prototype-mobile{display:none}.sidebar-foot{margin:0;padding:4px}.sidebar #sharingBar{width:100%;margin:0;padding:10px;background:#a94f25;border-color:#da8658;color:#fff4ec;box-shadow:none}.sidebar #sharingBar #sharingStatus{color:#fff4ec}.sidebar #sharingBar .btn{background:#fff;color:#66815c;border-color:#e5ded8}}
+
+/* Hide the lower information panels while retaining their data and controls. */
+.bottom-grid{display:none!important}
