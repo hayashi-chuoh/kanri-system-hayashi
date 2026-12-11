@@ -142,3 +142,18 @@ tbody td{background:#fff}td:first-child{background:#fff}tbody tr:hover td{backgr
 
 /* Hide the sidebar branding, workspace label and navigation while preserving the calendar and status area. */
 .sidebar>.brand,.sidebar>.workspace,.sidebar>.nav-caption,.sidebar>.nav,.sidebar>.sidebar-guide{display:none!important}
+
+/* Split each direct-ship condition into labeled boxes; keep notes beneath. */
+.condition-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-items:stretch}
+.condition-box{display:flex;flex-direction:column;gap:5px;min-width:0;padding:7px 8px;background:#f6f5f4;border:1px solid #dedbd8;border-radius:5px;white-space:pre-line}
+.condition-box>b{font-size:9px;font-weight:600;color:#b95b2b}
+.condition-box>span{font-size:10px;line-height:1.6;color:#625d58;overflow-wrap:anywhere}
+.condition-note-label{display:block;margin-top:6px;font-size:9px;font-weight:600;color:#827d77}
+.condition-note-inline{display:block;font-size:10px;color:#756e68;line-height:1.8;white-space:pre-line;margin-top:2px;overflow-wrap:anywhere}
+.card-conditions .condition-pair,.week-conditions .condition-pair{gap:5px}
+.card-conditions .condition-box{padding:8px}
+.card-conditions .condition-box>b{font-size:10px}
+.card-conditions .condition-box>span{font-size:12px}
+.week-conditions .condition-box{padding:6px}
+.week-conditions .condition-box>span{font-size:9px}
+@media(max-width:700px){.direct-conditions{min-width:230px}.condition-box{padding:8px}.condition-box>b,.condition-note-label{font-size:10px}.condition-box>span,.condition-note-inline{font-size:12px}.week-conditions .condition-box>span{font-size:11px}}
