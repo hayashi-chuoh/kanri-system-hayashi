@@ -182,3 +182,6 @@ tbody td{background:#fff}td:first-child{background:#fff}tbody tr:hover td{backgr
 @media(max-width:700px){.board-toolbar .board-title{align-items:flex-start;flex-direction:column;gap:8px}.board-title #boardTitle{font-size:17px;white-space:normal}.board-title .title-live-clock{gap:8px}.board-title .title-live-clock #liveClockDate{font-size:13px}.board-title .title-live-clock .clock-line strong{font-size:22px}}
 
 @media(min-width:701px){.board-toolbar>.controls{display:grid;grid-template-columns:minmax(320px,1fr) auto auto;grid-template-rows:auto auto;gap:10px 14px}.board-toolbar>.controls>.date-control{grid-area:1/1/2/2;flex-wrap:nowrap;min-width:0}.board-toolbar>.controls>.live-calculation{grid-area:1/2/2/3}.board-toolbar>.controls>.view-switch{grid-area:1/3/2/4;margin:0}.board-toolbar>.controls>.cutoff-notice{grid-area:2/1/3/4;width:100%;margin:0}}
+
+/* Keep the previously removed cutoff banner out of the order controls. */
+#cutoffNotice{display:none!important}
