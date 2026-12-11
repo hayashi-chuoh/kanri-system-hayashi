@@ -195,3 +195,15 @@ table:not(.week-table) .publisher-name+.publisher-sub{display:none!important}
 
 /* Hide the lower information panels while retaining their data and controls. */
 .bottom-grid{display:none!important}
+
+/* Sidebar quick access to minimum-arrival reference. */
+.sidebar>#openEarliestArrival{display:flex!important;flex:0 0 auto;margin:8px 0;padding:11px 10px;background:#ad5227;color:#fff7f1;border:1px solid #d8865d;border-radius:6px;font-weight:700}
+.sidebar>#openEarliestArrival:hover{background:#95431e}
+.earliest-arrival-dialog{width:min(1160px,calc(100vw - 28px));max-width:none;max-height:min(90vh,900px);padding:0;border:1px solid #e2d6ce;border-radius:12px;background:#f7f7f5;color:#253b38;box-shadow:0 20px 70px #20140f45;overflow:auto}
+.earliest-arrival-dialog::backdrop{background:#17231fc2}
+.earliest-arrival-dialog>.drawer-head{position:sticky;top:0;z-index:1;margin:0;padding:15px 18px;background:#fff;border-bottom:1px solid #e8e2dd}
+.earliest-arrival-dialog h2{margin:0;color:#b75b2b;font-size:19px}
+#earliestArrivalDialogContent{padding:0 16px 16px}
+#earliestArrivalDialogContent .earliest-arrival{display:block!important;margin-top:0;border:0;padding:8px 4px}
+.shell main>.earliest-arrival{display:none!important}
+@media(max-width:600px){.earliest-arrival-dialog>.drawer-head{padding:13px 14px}#earliestArrivalDialogContent{padding:0 8px 10px}}
