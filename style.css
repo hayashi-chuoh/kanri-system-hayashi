@@ -170,3 +170,7 @@ tbody td{background:#fff}td:first-child{background:#fff}tbody tr:hover td{backgr
 .quick-calendar.this-month{background:#fff0e3;border:2px solid #ce7c4c;box-shadow:0 3px 10px #9e481e2b}
 .quick-calendar.this-month .quick-calendar-heading span{display:inline-block;padding:2px 8px;border-radius:999px;background:#f1c8aa;color:#713716;font-size:11px;font-weight:800}
 .quick-calendar.this-month .quick-calendar-heading strong{color:#713716;font-weight:750}
+
+
+/* Show the app title at the top of the orange calendar sidebar. */
+@media(min-width:901px){.sidebar::before{content:"宅直納期早見表";display:block;flex:0 0 auto;margin:0 0 12px;color:#fff8f1;font-size:17px;line-height:1.45;letter-spacing:.3px;font-weight:700}.top-dashboard-left .page-title-heading h1{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
