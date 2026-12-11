@@ -106,3 +106,9 @@ const renderWithoutQuickCalendars=render;
 render=function(){renderQuickCalendars();return renderWithoutQuickCalendars()};
 $('#quickCalendars').addEventListener('click',event=>{const button=event.target.closest('[data-quick-date]');if(!button)return;$('#orderDate').value=button.dataset.quickDate;followToday=$('#orderDate').value===today();render()});
 renderQuickCalendars();
+
+
+// Make the active publisher filter a one-tap clear action.
+const publisherSearchButton=$('#openPublisherSearch'),publisherSearchForm=$('#publisherSearchForm');
+const submitPublisherSearch=publisherSearchForm.onsubmit;publisherSearchForm.onsubmit=e=>{submitPublisherSearch(e);if(selectedPublisherIds.length)$('#publisherSearchLabel').textContent='選択解除'};
+publisherSearchButton.onclick=()=>{if(selectedPublisherIds.length){selectedPublisherIds=[];document.querySelectorAll('[data-publisher-select]').forEach(input=>input.checked=false);$('#publisherSearchLabel').textContent='出版社を選択';render();return}document.querySelectorAll('[data-publisher-select]').forEach(input=>input.checked=false);publisherSearchDialog.showModal()};
