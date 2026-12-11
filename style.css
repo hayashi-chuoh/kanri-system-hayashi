@@ -126,3 +126,6 @@ th{background:#e9e8e6;color:#625d58;border-color:#d8d6d3}td{color:#625d58;border
 .cal-day{background:#f1f0ee;color:#60564e}.cal-day.weekend{background:#e9e7e4;color:#827d77}.cal-day.range{background:#ffede2;border-color:#e5ad8b;color:#a84e20}.cal-day.closure{background:#f1efed;border-color:#d8d2cc;color:#786555}
 .journey-step:before{background:#d66a2c;box-shadow:0 0 0 1px #e5ad8b}.journey-step h3,.journey-step strong,.order-summary b{color:#ba5c2c}.journey-step.blue:before{background:#71859d;box-shadow:0 0 0 1px #b5c0cc}
 .publisher-notes-dialog textarea{border-color:#d9d6d2;color:#403a36}.publisher-notes-dialog textarea:focus{outline-color:#e78348}#toast{background:#9e481e;color:#fff}
+
+/* Keep desktop shipment rows on a white surface. */
+tbody td{background:#fff}td:first-child{background:#fff}tbody tr:hover td{background:#fffaf6}
