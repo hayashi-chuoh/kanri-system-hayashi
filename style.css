@@ -185,3 +185,7 @@ tbody td{background:#fff}td:first-child{background:#fff}tbody tr:hover td{backgr
 
 /* Keep the previously removed cutoff banner out of the order controls. */
 #cutoffNotice{display:none!important}
+
+/* Hide delivery type below each publisher name. */
+/* Hide delivery type below each publisher name. */
+table:not(.week-table) .publisher-name+.publisher-sub{display:none!important}
