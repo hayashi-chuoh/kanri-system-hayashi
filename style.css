@@ -73,3 +73,30 @@ header{position:sticky;top:0;z-index:10;box-shadow:0 2px 8px #233b2805}
 @media(max-width:700px){
  .board-toolbar>.controls{margin:0 0 13px}
 }
+
+
+/* Warm orange visual theme. */
+:root{--ink:#3d312a;--muted:#96877c;--line:#eadfd5;--teal:#c9652d;--green:#d8793d;--amber:#bf6b32;--bg:#fbf7f2;--blue:#778ca7}
+body{background:#fbf7f2;color:#3d312a}
+.sidebar{background:#352820;color:#e4d5c8}
+.brand{color:#fff6ed}.brand-mark{border-color:#e5a578;color:#ffd0a6}
+.brand small,.workspace small,.nav-caption,.small-label{color:#c49370}
+.workspace{border-color:#584333}.workspace>span{background:#5a4030;color:#ffd5b2}
+.nav{color:#dec5b0}.nav.active{background:#a94f25;color:#fff4e8}.nav i{color:#ffd1a4}
+.sidebar-guide{border-color:#604736}.sidebar-foot{color:#ddc1a8}
+.btn.primary,#openSettings{background:#c9652d;border-color:#c9652d;color:#fff}
+.text-btn{color:#b85b2a}
+.quick-cal-day.selected{background:#c9652d;color:#fff}
+.quick-cal-day.today{box-shadow:inset 0 0 0 1px #d8793d}
+.quick-cal-day.selected.today{box-shadow:inset 0 0 0 1px #8d431f}
+.view-switch .selected{color:#b85b2a}
+.stat-symbol.green-bg{background:#fff0e3;color:#c9652d}
+.stat-symbol.amber-bg{background:#fff2e4;color:#c27735}
+.summary-item strong{color:#6b432b}
+.publisher-name,.board-title h2,h1,h2{color:#44342b}
+.ship-date{color:#bd632f}
+.date-nav button,.field-label{color:#9d704e}
+.controls,.summary,.board,.event-preview,.method,.quick-calendar{border-color:#eadfd5}
+.controls{background:#fffdfb}.quick-calendar{background:#fffdfa}
+.cutoff-notice{background:#fff2df;border-color:#e9bf83;border-left-color:#d8793d;color:#80502b}
+.handoff-control,.busy-toggle,.busy-header{display:none!important}
