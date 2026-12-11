@@ -207,3 +207,35 @@ table:not(.week-table) .publisher-name+.publisher-sub{display:none!important}
 #earliestArrivalDialogContent .earliest-arrival{display:block!important;margin-top:0;border:0;padding:8px 4px}
 .shell main>.earliest-arrival{display:none!important}
 @media(max-width:600px){.earliest-arrival-dialog>.drawer-head{padding:13px 14px}#earliestArrivalDialogContent{padding:0 8px 10px}}
+
+/* Desktop readability: use the available workspace width and increase table type. */
+@media(min-width:901px){
+  main{max-width:none;width:100%;padding:34px clamp(26px,2.2vw,44px) 28px}
+  body{font-size:15px}
+  .board-title #boardTitle{font-size:25px}
+  .board-title .title-live-clock #liveClockDate{font-size:20px}
+  .board-title .title-live-clock .clock-line strong{font-size:32px}
+  .board-toolbar{padding:24px 26px 17px;gap:20px}
+  .toolbar-actions{gap:12px}
+  .publisher-search-trigger{font-size:13px;min-height:46px;padding:0 14px}
+  .legend{font-size:12px;gap:23px;padding:0 26px 18px}
+  table{font-size:14px}
+  th{font-size:12px;padding:15px 17px}
+  td{padding:19px 17px}
+  th:first-child,td:first-child{padding-left:27px}
+  .publisher-name{font-size:14px;max-width:300px;margin-bottom:7px}
+  .ship-date{font-size:18px}
+  .ship-date em{font-size:12px}
+  .ship-date small{font-size:10px}
+  .cutoff{font-size:13px}
+  .cutoff small{font-size:10px}
+  .condition-box{padding:10px 12px}
+  .condition-box>b{font-size:11px}
+  .condition-box>span{font-size:13px;line-height:1.7}
+  .condition-note-label{font-size:11px}
+  .condition-note-inline{font-size:12px;line-height:1.8}
+  .table-footer{font-size:12px;padding:17px 26px}
+  .other-publishers-toggle{font-size:15px}
+}
+.other-publishers-toggle{display:block;width:100%;padding:14px 18px;border:0;border-top:1px solid #eadfd5;background:#fffaf6;color:#b75b2b;font-weight:700;text-align:center}
+.other-publishers-toggle:hover{background:#fff2e9}
