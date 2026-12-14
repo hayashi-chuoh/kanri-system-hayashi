@@ -262,5 +262,7 @@ table:not(.week-table) .publisher-name+.publisher-sub{display:none!important}
 .converter-paste-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
 .converter-paste-options button{min-width:0;padding:8px 4px;border:1px solid #efb58f;border-radius:5px;background:#fff7f1;color:#98441e;font-size:10px;font-weight:700;text-align:center;white-space:nowrap}
 .converter-paste-options button:hover{background:#ffeadc}
+.card-input-date{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 14px 13px;padding:9px 11px;border-radius:5px;background:#f6f2ef;color:#67564a;font-size:11px}
+.card-input-date .ship-date{font-size:22px;white-space:nowrap}
 
 @media(min-width:901px){.top-dashboard{position:sticky;top:0;z-index:30;background:#f1f1f0;padding-top:12px}.board{overflow:visible}.board-toolbar{position:sticky;top:var(--dashboard-sticky-height,180px);z-index:20;background:#fff}.legend{position:sticky;top:calc(var(--dashboard-sticky-height,180px) + var(--toolbar-sticky-height,140px));z-index:19;background:#fff}}
