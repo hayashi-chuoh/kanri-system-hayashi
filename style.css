@@ -255,4 +255,4 @@ table:not(.week-table) .publisher-name+.publisher-sub{display:none!important}
 .converter-paste-actions{display:flex;justify-content:flex-end;margin-top:18px}
 @media(max-width:700px){.converter-paste-dialog{width:calc(100vw - 24px);max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);border-radius:9px}.converter-paste-head{padding:18px 16px 13px;gap:10px}.converter-paste-head h2{font-size:16px}.converter-paste-body{padding:16px}.converter-paste-body table{font-size:15px}.converter-paste-body td{padding:11px 9px}.converter-paste-actions .btn{min-height:46px}}
 
-.sidebar>#openConverterPaste{display:flex!important}
+.sidebar>#openConverterPaste,.sidebar>#openPaste16{display:flex!important}
