@@ -246,13 +246,15 @@ table:not(.week-table) .publisher-name+.publisher-sub{display:none!important}
 .converter-paste-dialog{width:min(560px,calc(100vw - 32px));max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px);margin:auto;padding:0;border:1px solid #dedbd8;border-radius:10px;background:#fff;color:#403a36;box-shadow:0 18px 60px #2d211c35}
 .converter-paste-dialog::backdrop{background:#1d241f70;backdrop-filter:blur(2px)}
 .converter-paste-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding:22px 24px 16px;border-bottom:1px solid #e8e3df}
+.converter-paste-head>div:first-child{min-width:0;flex:1}
+.converter-paste-head-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.converter-paste-copy{min-height:38px;padding:8px 13px;white-space:nowrap;font-size:13px}
 .converter-paste-head h2{font-size:18px;line-height:1.5;color:#a94f25}
 .converter-paste-head p{margin:7px 0 0;color:#7b716a;font-size:12px}
 .converter-paste-body{padding:20px 24px 24px}
 .converter-paste-body table{width:100%;border-collapse:collapse;font-size:15px}
 .converter-paste-body td{width:50%;padding:11px 12px;border:1px solid #4b4642;line-height:1.35}
 .converter-paste-body td:last-child{font-weight:700;text-align:center;white-space:nowrap}
-.converter-paste-actions{display:flex;justify-content:flex-end;margin-top:18px}
-@media(max-width:700px){.converter-paste-dialog{width:calc(100vw - 24px);max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);border-radius:9px}.converter-paste-head{padding:18px 16px 13px;gap:10px}.converter-paste-head h2{font-size:16px}.converter-paste-body{padding:16px}.converter-paste-body table{font-size:15px}.converter-paste-body td{padding:11px 9px}.converter-paste-actions .btn{min-height:46px}}
+@media(max-width:700px){.converter-paste-dialog{width:calc(100vw - 24px);max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);border-radius:9px}.converter-paste-head{padding:18px 16px 13px;gap:10px}.converter-paste-head h2{font-size:16px}.converter-paste-copy{min-height:36px;padding:7px 10px}.converter-paste-body{padding:16px}.converter-paste-body table{font-size:15px}.converter-paste-body td{padding:11px 9px}}
 
 .sidebar>#openConverterPaste,.sidebar>#openPaste16{display:flex!important}
