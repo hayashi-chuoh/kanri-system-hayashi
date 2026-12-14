@@ -249,7 +249,7 @@ table:not(.week-table) .publisher-name+.publisher-sub{display:none!important}
 .converter-paste-head>div:first-child{min-width:0;flex:1}
 .converter-paste-head-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
 .converter-paste-copy{min-height:38px;padding:8px 13px;white-space:nowrap;font-size:13px}
-.converter-paste-head h2{font-size:18px;line-height:1.5;color:#a94f25}
+.converter-paste-head h2{font-size:16px;line-height:1.5;color:#a94f25}
 .converter-paste-head p{margin:7px 0 0;color:#7b716a;font-size:12px}
 .converter-paste-body{padding:20px 24px 24px}
 .converter-paste-body table{width:100%;border-collapse:collapse;font-size:15px}
