@@ -277,7 +277,7 @@ table:not(.week-table) .publisher-name+.publisher-sub{display:none!important}
   body{font-family:Arial,"Noto Sans JP",sans-serif}
   .sidebar,.top-dashboard,.board-toolbar,.legend,.bottom-grid,.table-footer,#otherPublishersToggle,.earliest-arrival,#toast,dialog,footer{display:none!important}
   .shell{display:block!important;width:auto!important;margin:0!important;padding:0!important}
-  main{display:block!important;width:auto!important;max-width:none!important;margin:0!important;padding:0!important}
+  main{display:block!important;width:121.95%!important;max-width:none!important;margin:0!important;padding:0!important;zoom:.82!important}
   .print-sheet-heading{display:flex!important;align-items:baseline;justify-content:space-between;gap:8mm;margin:0 0 3mm;padding:0 0 2mm;border-bottom:1px solid #666}
   .print-sheet-heading h1{margin:0;font-size:12pt;line-height:1.15;font-weight:700}
   .print-sheet-heading p{margin:0;font-size:8pt;white-space:nowrap}
